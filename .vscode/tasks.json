@@ -1,0 +1,12 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Check backend syntax",
+			"type": "shell",
+			"command": "cd backend && npm run check",
+			"isBackground": false,
+			"group": "build"
+		}
+	]
+}

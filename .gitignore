@@ -1,0 +1,8 @@
+node_modules/
+backend/node_modules/
+backend/.env
+android/.gradle/
+android/local.properties
+android/**/build/
+android/.idea/
+*.iml
